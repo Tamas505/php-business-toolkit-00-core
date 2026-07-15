@@ -1,0 +1,10 @@
+# IDE
+.vscode/
+.idea/
+
+# Operációs rendszer
+.DS_Store
+Thumbs.db
+
+# Logok
+*.log
